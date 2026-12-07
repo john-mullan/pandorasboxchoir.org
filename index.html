@@ -1,12 +1,12 @@
-<!DOCTYPE html>
-<html lang="en" data-panels="listing" data-navtop="painted" data-wmsrc="canvas" data-sep="dot" data-wmfast="pending">
+<!doctype html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="color-scheme" content="only light">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<link rel="canonical" href="https://pandorasboxchoir.org/">
+<meta name="color-scheme" content="only light">
 <meta name="theme-color" content="#F1E6D5">
+<link rel="canonical" href="https://pandorasboxchoir.org/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pandora’s Box">
 <meta property="og:url" content="https://pandorasboxchoir.org/">
@@ -21,888 +21,206 @@
 <title>Pandora’s Box | Professional chamber choir in Washington, DC &amp; Baltimore</title>
 <meta name="description" content="Pandora’s Box is a professional chamber choir in Washington, DC and Baltimore. Join our mailing list for concert announcements and choir news.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Ctext%20x%3D%2250%22%20y%3D%2288%22%20font-size%3D%2292%22%20text-anchor%3D%22middle%22%20font-family%3D%22Apple%20Color%20Emoji%2CSegoe%20UI%20Emoji%2CNoto%20Color%20Emoji%2Csans-serif%22%3E%F0%9F%8F%BA%3C%2Ftext%3E%3C%2Fsvg%3E">
+<script>document.documentElement.classList.add('js');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&display=swap">
-<!--
-These webfonts were purchased at www.ParaType.com
-You can purchase them too. Please don't steal them.
-
-Please don't remove this notice. Thanks.
--->
-<style data-local-fonts="korinna">
-/* Font ITC Korinna: Copyright (c) ParaType, 2026. All rights reserved. */
-@font-face {
-  font-family: "ITC Korinna";
-  src: url("assets/fonts/korinna/itc-korinna_bold.woff2") format("woff2"),
-       url("assets/fonts/korinna/itc-korinna_bold.woff") format("woff");
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-}
-</style>
-<style>
-
-:root {
-  
-  --wm-sat: 1.7;
-  --wm-bri: .67;
-  --wm-con: 1.15;
-  --wm-x: 50%;
-  --wm-y: 82%;
-  --wash: 0%;
-  --ground: color-mix(in srgb, #163125 var(--wash), #F1E6D5);
-  --ground-2: color-mix(in srgb, #163125 var(--wash), #E7D9C3);
-  --ink: #163125;
-  --muted: #486054;
-  --accent: #265440;
-  --season: #7E512A;
-  --glow: #C9903F;
-  --spark: #C94E16;
-  --spark-text: #A93F0E;
-  --on-accent: #F1E6D5;
-  --white: #FFFDF8;
-  --hair: color-mix(in srgb, var(--ink) 22%, transparent);
-  --src-blooms: url("assets/derived/redon-nga-band-blooms.jpg");
-  --src-ridge: url("assets/derived/redon-nga-band-ridge.jpg");
-  --src-supporter: url("assets/derived/redon-nga-hero-wide.jpg");
-  --src-humus: url("assets/derived/redon-nga-band-humus.jpg");
-  --wm-source-crop: url("assets/derived/redon-nga-wordmark.jpg");
-  --wm-source-canvas: url("assets/derived/redon-nga-canvas-w1746.jpg");
-  --wm-fast-strip-lo: url("assets/derived/redon-h7-vivid-travel-w1200.jpg");
-  --wm-fast-strip-hi: url("assets/derived/redon-h7-vivid-travel-w1746.jpg");
-  --wm-fast-strip: var(--wm-fast-strip-lo);
-  --wm-fast-mask: url("assets/derived/pandora-h7-wordmark-mask.png");
-}
-
-@media (min-width: 1200px), (min-width: 600px) and (min-resolution: 1.5dppx) {
-  :root { --wm-fast-strip: var(--wm-fast-strip-hi); }
-}
-
-*, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body {
-  margin: 0;
-  overflow-x: hidden;
-  background: var(--ground);
-  color: var(--ink);
-  font-family: Newsreader, Georgia, "Times New Roman", serif;
-  font-size: 1.1rem;
-  line-height: 1.58;
-  -webkit-font-smoothing: antialiased;
-}
-a { color: var(--accent); text-underline-offset: 3px; }
-button, input { font: inherit; }
-a:focus-visible, button:focus-visible, input:focus-visible {
-  outline: 3px solid var(--spark);
-  outline-offset: 4px;
-}
-.wrap { width: min(1120px, calc(100% - clamp(40px, 8vw, 96px))); margin-inline: auto; }
-.display, .wordmark h1, .panel h3, .brand-name {
-  font-family: "ITC Korinna", Georgia, serif;
-  font-weight: 700;
-  letter-spacing: .01em;
-  line-height: .98;
-  text-transform: uppercase;
-}
-.display { margin: 10px 0 0; font-size: clamp(2.25rem, 4.4vw, 3.75rem); }
-.kicker {
-  margin: 0;
-  color: var(--season);
-  font-family: Archivo, "Helvetica Neue", Arial, sans-serif;
-  font-variation-settings: "wdth" 82;
-  font-size: .73rem;
-  font-weight: 650;
-  letter-spacing: .15em;
-  line-height: 1.45;
-  text-transform: uppercase;
-}
-.btn {
-  display: inline-flex;
-  min-height: 46px;
-  align-items: center;
-  justify-content: center;
-  padding: .82em 1.42em;
-  border: 1px solid var(--accent);
-  border-radius: 0;
-  background: var(--accent);
-  color: var(--on-accent);
-  cursor: pointer;
-  font-family: Archivo, "Helvetica Neue", Arial, sans-serif;
-  font-size: .78rem;
-  font-weight: 680;
-  letter-spacing: .09em;
-  line-height: 1.1;
-  text-decoration: none;
-  text-transform: uppercase;
-}
-.btn:hover { filter: brightness(1.1); }
-.btn.ghost { border-color: var(--hair); background: transparent; color: var(--ink); }
-.btn.ghost:hover { border-color: var(--accent); color: var(--accent); filter: none; }
-section { padding-block: clamp(52px, 6.5vw, 82px); border-top: 1px solid var(--hair); }
-
-.navband { border-bottom: 1px solid var(--hair); background: var(--ground); }
-.site-header {
-  min-height: 76px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 28px;
-  padding-block: 15px;
-}
-.brand-lockup {
-  display: inline-flex;
-  align-items: baseline;
-  gap: 12px;
-  color: var(--ink);
-  text-decoration: none;
-  white-space: nowrap;
-}
-.brand-name { padding-top: 5px; border-top: 2px solid var(--accent); font-size: 1.02rem; }
-.brand-kind {
-  padding-left: 12px;
-  border-left: 1px solid var(--hair);
-  color: var(--muted);
-  font-family: Archivo, "Helvetica Neue", Arial, sans-serif;
-  font-size: .66rem;
-  font-weight: 650;
-  letter-spacing: .12em;
-  text-transform: uppercase;
-}
-.site-nav { display: flex; align-items: center; gap: clamp(14px, 2.4vw, 28px); }
-.site-nav .navlink {
-  color: var(--ink);
-  font-family: Archivo, "Helvetica Neue", Arial, sans-serif;
-  font-size: .74rem;
-  font-weight: 620;
-  letter-spacing: .11em;
-  text-decoration: none;
-  text-transform: uppercase;
-}
-.site-nav .navlink:hover { color: var(--accent); }
-
-.navband { position: relative; }
-.navband > .wrap { position: relative; z-index: 1; }
-
-html[data-navtop="painted"] .navband {
-  background:
-    linear-gradient(rgba(241,230,213,.48), rgba(241,230,213,.48)),
-    var(--src-blooms) center 60% / cover;
-}
-
-html[data-navtop="wash"] .navband {
-  background:
-    linear-gradient(rgba(241,230,213,.62), rgba(241,230,213,.62)),
-    var(--src-blooms) center 60% / cover;
-}
-
-html[data-navtop="defocus"] .navband { overflow: hidden; background: var(--ground); }
-html[data-navtop="defocus"] .navband::before {
-  content: "";
-  position: absolute;
-  z-index: 0;
-  inset: -16px;
-  background:
-    linear-gradient(rgba(241,230,213,.21), rgba(241,230,213,.21)),
-    var(--src-blooms) center 60% / cover;
-  filter: blur(6px);
-}
-
-html[data-navtop="ridge"] .navband {
-  background:
-    linear-gradient(rgba(241,230,213,.15), rgba(241,230,213,.15)),
-    var(--src-ridge) center 20% / cover;
-}
-
-html:not([data-navtop="plain"]) .brand-kind {
-  border-left-color: color-mix(in srgb, var(--ink) 34%, transparent);
-  color: var(--ink);
-}
-
-.sep { margin-inline: 0; }
-.sep::before { content: "\00B7"; }
-
-html[data-sep="rule"] .sep { margin-inline: .16em; }
-html[data-sep="rule"] .sep::before {
-  content: "";
-  display: inline-block;
-  width: 1px;
-  height: .74em;
-  vertical-align: -.05em;
-  background: currentColor;
-  opacity: .5;
-}
-
-html[data-sep="round"] .sep { margin-inline: .05em; }
-html[data-sep="round"] .sep::before {
-  content: "";
-  display: inline-block;
-  width: .17em;
-  height: .17em;
-  border-radius: 50%;
-  vertical-align: .25em;
-  background: currentColor;
-}
-
-html[data-sep="stack"] .sep { display: none; }
-html[data-sep="stack"] .work { display: block; }
-html[data-sep="stack"] .panel h3 .composer {
-  display: block;
-  margin-bottom: .28em;
-  color: var(--season);
-  font-size: .52em;
-  letter-spacing: .13em;
-}
-
-.hero {
-  position: relative;
-  min-height: max(560px, calc(100svh - 76px));
-  display: flex;
-  align-items: center;
-  overflow-x: clip;
-  overflow-y: visible;
-  padding-block: clamp(52px, 6vw, 82px);
-  border-top: 0;
-}
-.hero .bgplate {
-  position: absolute;
-  z-index: 0;
-  top: 7%;
-  right: -2%;
-  bottom: -5%;
-  width: 64%;
-  background: url("assets/derived/plate-007-full-pen-smooth-tight-accent.svg") right bottom / contain no-repeat;
-  opacity: .31;
-  pointer-events: none;
-}
-.hero .fade {
-  position: absolute;
-  z-index: 1;
-  inset: 0;
-  background: linear-gradient(90deg, var(--ground) 0%, var(--ground) 31%, color-mix(in srgb, var(--ground) 58%, transparent) 45%, transparent 60%);
-  pointer-events: none;
-}
-.hero .wrap { position: relative; z-index: 2; }
-.hero-copy { max-width: 46rem; }
-.hero .kicker { color: var(--spark-text); }
-.wordmark { display: inline-block; margin-top: 20px; text-decoration: none; }
-.wordmark .lid {
-  display: block;
-  width: 100%;
-  height: 4px;
-  margin-bottom: clamp(10px, 1.6vw, 18px);
-  background: var(--spark);
-  transform-origin: 12% 50%;
-  transition: transform .45s cubic-bezier(.2, .8, .2, 1);
-}
-.wordmark:hover .lid, .wordmark:focus-visible .lid, .wordmark:active .lid { transform: translateY(-10px) rotate(-1.6deg); }
-.wordmark h1 {
-  margin: 0;
-  font-size: clamp(2.5rem, 11.4vw, 9.6rem);
-  line-height: .92;
-  background-color: var(--accent);
-  background-image: var(--wm-source-crop);
-  background-position: var(--wm-x) var(--wm-y);
-  background-size: cover;
-  background-repeat: no-repeat;
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  color: transparent;
-  
-  filter: saturate(var(--wm-sat)) brightness(var(--wm-bri)) contrast(var(--wm-con));
-}
-
-html[data-wmsrc="canvas"]:not([data-wmfast]) .wordmark h1 { background-image: var(--wm-source-canvas); }
-
-.wordmark-stage { position: relative; display: block; }
-.wordmark-window {
-  position: absolute;
-  inset: 0;
-  overflow: hidden;
-  contain: paint;
-  isolation: isolate;
-  pointer-events: none;
-  opacity: 0;
-  -webkit-mask-image: var(--wm-fast-mask);
-  -webkit-mask-position: 0 0;
-  -webkit-mask-repeat: no-repeat;
-  -webkit-mask-size: 100% 100%;
-  mask-image: var(--wm-fast-mask);
-  mask-mode: alpha;
-  mask-position: 0 0;
-  mask-repeat: no-repeat;
-  mask-size: 100% 100%;
-}
-.wordmark-firefox {
-  position: absolute;
-  inset: 0;
-  display: none;
-  width: 100%;
-  height: 100%;
-  contain: strict;
-  pointer-events: none;
-  opacity: 0;
-  transform: translateZ(0);
-}
-
-@supports (-moz-appearance: none) {
-  .wordmark-window { display: none; }
-  .wordmark-firefox { display: block; }
-}
-.wordmark-paint {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  aspect-ratio: 1746 / 1114;
-  background: var(--wm-fast-strip) 0 0 / 100% 100% no-repeat;
-  backface-visibility: hidden;
-  transform: translate3d(0, 0, 0);
-  transform-origin: 0 0;
-}
-html[data-wmfast] .wordmark h1 {
-  background-image: var(--wm-fast-strip);
-  background-position: 50% 0;
-  background-size: cover;
-  filter: none;
-}
-html[data-wmfast="active"] .wordmark h1 { opacity: 0; }
-html[data-wmfast="active"] .wordmark-window { opacity: 1; }
-html[data-wmfast="active"] .wordmark-firefox { opacity: 1; }
-html[data-wmfast="active"][data-wmtravel="on"] .wordmark-paint { will-change: transform; }
-@supports not ((background-clip: text) or (-webkit-background-clip: text)) {
-  .wordmark h1 { background: none !important; -webkit-text-fill-color: currentColor; color: var(--accent); filter: none !important; opacity: 1 !important; }
-  .wordmark-window, .wordmark-firefox { display: none; }
-}
-.hero-sentence {
-  max-width: 30ch;
-  margin: clamp(20px, 3vw, 28px) 0 0;
-  font-size: clamp(1.25rem, 2.5vw, 1.7rem);
-  font-style: italic;
-  line-height: 1.35;
-}
-.hero-dates { margin: 12px 0 0; color: var(--muted); font-variant-numeric: tabular-nums; }
-.hero-dates strong { color: var(--ink); font-weight: 600; }
-.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
-
-.band {
-  height: clamp(108px, 15vw, 172px);
-  border-block: 1px solid var(--hair);
-  background-position: center;
-  background-size: cover;
-}
-.band.blooms { background-image: var(--src-blooms); }
-.band.ridge { height: clamp(80px, 10vw, 118px); background-image: var(--src-ridge); background-position: center 76%; }
-.band.humus { height: clamp(118px, 16vw, 182px); border-bottom: 0; background-image: var(--src-humus); background-position: center 42%; }
-
-.claim { border-top: 0; }
-.claim p {
-  max-width: 40ch;
-  margin: 0;
-  font-size: clamp(1.35rem, 2.9vw, 2.3rem);
-  font-weight: 380;
-  line-height: 1.4;
-  text-wrap: pretty;
-}
-
-.season { border-top: 0; background: var(--white); }
-.season-head { max-width: 680px; }
-.season-lede { max-width: 58ch; margin: 14px 0 0; color: var(--muted); }
-.panels { margin-top: clamp(30px, 4vw, 46px); border-top: 1px solid var(--hair); }
-.panel {
-  display: grid;
-  grid-template-columns: minmax(150px, 205px) minmax(0, 1fr);
-  column-gap: clamp(24px, 4.2vw, 54px);
-  row-gap: 8px;
-  padding-block: clamp(25px, 3.7vw, 42px);
-  border-bottom: 1px solid var(--hair);
-}
-.panel > * { grid-column: 2; margin-block: 0; }
-.panel .when {
-  grid-column: 1;
-  grid-row: 1 / span 4;
-  max-width: 22ch;
-  color: var(--season);
-  font-family: Archivo, "Helvetica Neue", Arial, sans-serif;
-  font-size: .74rem;
-  font-variant-numeric: tabular-nums;
-  font-weight: 650;
-  letter-spacing: .12em;
-  line-height: 1.48;
-  text-transform: uppercase;
-}
-.panel h3 { font-size: clamp(1.45rem, 2.5vw, 2rem); line-height: 1.06; }
-.panel .also { color: var(--muted); font-style: italic; }
-.panel .why { max-width: 62ch; margin-top: 5px; }
-.panel .ticket { margin-top: 8px; }
-/* Concert art: on the next concert only */
-.panel-art { grid-column: 1 / -1; margin: 0 0 clamp(16px, 2.2vw, 26px); }
-.panel-art picture, .panel-art img { display: block; width: 100%; height: auto; }
-.panel-art img { background: #0E0C0A; }
-.panel-art figcaption {
-  margin-top: 8px;
-  color: var(--muted);
-  font-size: .78rem;
-  line-height: 1.35;
-  text-align: right;
-}
-.panel.has-art .when { grid-row: 2 / span 4; }
-@media (max-width: 700px) {
-  .panel-art { margin-bottom: 10px; }
-  .panel-art figcaption { text-align: left; }
-}
-
-.join { border-top: 0; text-align: center; }
-.join > .wrap > .inner {
-  max-width: 660px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 16px;
-  margin-inline: auto;
-}
-.pandora-mark {
-  width: clamp(112px, 12vw, 145px);
-  aspect-ratio: 1040 / 1049;
-  background: url("assets/derived/pandora-welded-season.svg") center / contain no-repeat;
-}
-
-.join > .wrap > .inner { container-type: inline-size; }
-.join .display {
-  margin-top: 0;
-  font-size: clamp(1.05rem, 7cqi, 3.75rem);
-  white-space: nowrap;
-}
-.join .copy { max-width: 52ch; margin: 0; }
-.join .fine { margin: 0; color: var(--muted); font-size: .9rem; }
-
-.support { border-top: 0; background: var(--ground-2); }
-.support-grid {
-  display: grid;
-  grid-template-columns: minmax(0, .92fr) minmax(300px, 1.08fr);
-  gap: clamp(34px, 7vw, 92px);
-  align-items: stretch;
-}
-.support-copy { align-self: center; }
-.support .lede { max-width: 58ch; margin: 16px 0 0; }
-.support .actions { margin-top: 22px; }
-.support .fine { max-width: 58ch; margin: 14px 0 0; color: var(--muted); font-size: .94rem; }
-.support-art {
-  position: relative;
-  min-height: 330px;
-  overflow: hidden;
-  border: 1px solid var(--hair);
-  background-image: var(--src-supporter);
-  background-position: 40% 18%;
-  background-size: cover;
-}
-
-footer { padding-block: 40px 50px; background: var(--ink); color: #B9C6BC; font-size: .94rem; }
-footer .cols { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 24px 48px; }
-footer .fbrand { max-width: 54ch; margin: 0; color: var(--ground); }
-footer .status { margin: 0; }
-footer a { color: var(--ground); }
-footer .credit { max-width: 72ch; margin: 16px 0 0; font-size: .84rem; }
-
-.skip-link {
-  position: fixed;
-  z-index: 1200;
-  top: -80px;
-  left: 12px;
-  padding: 10px 16px;
-  background: var(--accent);
-  color: var(--on-accent);
-  font-family: Archivo, Arial, sans-serif;
-  font-size: .75rem;
-  font-weight: 700;
-  letter-spacing: .08em;
-  text-decoration: none;
-  text-transform: uppercase;
-}
-.skip-link:focus { top: 12px; }
-
-@media (max-width: 820px) {
-  .hero {
-    min-height: 0;
-    padding-bottom: clamp(190px, 54vw, 250px);
-  }
-  .hero .bgplate {
-    display: block;
-    top: auto;
-    right: -10%;
-    bottom: 2px;
-    width: 110%;
-    height: clamp(175px, 55vw, 250px);
-    background-position: right bottom;
-    background-size: contain;
-    opacity: .25;
-  }
-  .hero .fade {
-    display: block;
-    background: linear-gradient(180deg, var(--ground) 0%, var(--ground) 58%, color-mix(in srgb, var(--ground) 72%, transparent) 76%, transparent 100%);
-  }
-  .support-grid { grid-template-columns: 1fr; }
-  .support-art { min-height: 250px; }
-}
-@media (max-width: 700px) {
-  .brand-kind { display: none; }
-  .panel { display: flex; flex-direction: column; }
-  .panel .when { max-width: none; }
-}
-@media (max-width: 640px) {
-  .wrap { width: min(100% - 36px, 1120px); }
-  .site-header { display: grid; grid-template-columns: 1fr; gap: 14px; padding-block: 15px; }
-  .brand-lockup { display: grid; grid-template-columns: 1fr; gap: 4px; white-space: normal; }
-  .brand-kind { display: block; padding-left: 0; border-left: 0; font-size: .61rem; }
-  .site-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; width: 100%; border: 1px solid var(--hair); }
-  .site-nav .navlink, .site-nav .btn { min-height: 44px; display: flex; align-items: center; justify-content: center; padding: 8px 6px; text-align: center; }
-  .site-nav .btn { grid-column: 1 / -1; border: 0; }
-  .hero { padding: 48px 0 clamp(185px, 54vw, 220px); }
-  .wordmark h1 { font-size: clamp(2.4rem, 13vw, 4.6rem); }
-  .hero-actions .btn { flex: 1 1 100%; }
-  .display { font-size: clamp(2.1rem, 11.5vw, 3.35rem); }
-  .support-art { min-height: 220px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  *, *::before, *::after { animation: none !important; transition: none !important; }
-}
-@media (forced-colors: active) {
-  .wordmark-window, .wordmark-firefox { display: none; }
-  .wordmark h1 { opacity: 1 !important; background: none !important; -webkit-text-fill-color: currentColor; color: CanvasText; }
-  .support-art { border: 2px solid CanvasText; }
-}
-@media print {
-  .wordmark-window, .wordmark-firefox { display: none; }
-  .wordmark h1 { opacity: 1 !important; }
-}
-</style>
-<style data-h9="layout">
-
-@media (max-width: 830px) { .brand-kind { display: none; } }
-.site-nav .navlink, .site-nav .btn { white-space: nowrap; }
-.site-header { flex-wrap: wrap; row-gap: 10px; }
-
-@media (max-width: 640px) {
-  .site-header { gap: 10px; padding-block: 12px; }
-  .site-header > .brand-lockup { justify-self: start; }
-  .site-nav { display: flex; flex-wrap: wrap; }
-  .site-nav .navlink { flex: 1 0 auto; }
-  .site-nav .btn { flex: 1.6 0 auto; }
-  .site-nav .navlink, .site-nav .btn { padding: 8px 6px; font-size: .7rem; letter-spacing: .07em; }
-  
-  .site-nav a:focus-visible { outline-offset: -4px; }
-  .navband .site-nav .btn:focus-visible { outline-color: var(--on-accent); }
-}
-@media (max-width: 340px) {
-  .site-nav .navlink, .site-nav .btn { padding-inline: 5px; letter-spacing: .05em; }
-}
-
-.panel .when { max-width: none; }
-
-.panel .when > span:not(.vh) { display: block; text-wrap-style: balance; }
-.panel .when .date { white-space: nowrap; }
-@media (min-width: 701px) {
-  
-  .panel { grid-template-columns: minmax(150px, max(232px, 11rem)) minmax(0, 1fr); }
-}
-.vh {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
-}
-
-.display { font-size: clamp(2.3rem, 2.2rem + 2.06vw, 3.75rem); }
-.season-head, .support-copy { container-type: inline-size; }
-.season .display { font-size: min(clamp(2.3rem, 2.2rem + 2.06vw, 3.75rem), 14.5cqi); }
-.support .display { font-size: min(clamp(2.3rem, 2.2rem + 2.06vw, 3.75rem), 14cqi); }
-
-@media (max-width: 820px) {
-  .support-art { min-height: 0; height: clamp(250px, 62vw, 480px); background-position: 38% 30%; }
-}
-
-@media (min-width: 821px) and (max-width: 1300px) {
-  
-  .hero .bgplate {
-    width: clamp(47%, 54% + (100vw - 1100px) * .65 - max(0px, (760px - 100vh) * 1.2 - (100vw - 1100px) * .8), 64%);
-  }
-}
-@media (max-width: 820px) { .hero .bgplate { right: 0; width: 100%; opacity: .32; } }
-@media (max-width: 640px) { .hero .bgplate { height: clamp(175px, 50vw, 232px); } }
-
-.signup-embed { width: 100%; max-width: 530px; min-width: 0; }
-.signup-load-status { margin: 0; color: var(--muted); font: 400 .9rem/1.5 Archivo, Arial, sans-serif; }
-#signupEmbed .emailoctopus-form input[type="email"],
-#signupEmbed .emailoctopus-form input[type="submit"] { min-height: 54px; }
-
-@media (hover: hover) {
-  .btn:hover { filter: none; background: var(--ink); border-color: var(--ink); color: var(--on-accent); }
-  .btn.ghost:hover { background: var(--ink); border-color: var(--ink); color: var(--on-accent); }
-  .site-nav .navlink:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
-}
-.site-nav .navlink:hover { color: var(--ink); }   
-
-p { text-wrap: pretty; }
-
-h2, .kicker { text-wrap: balance; }
-.nowrap { white-space: nowrap; }
-
-.join .display { white-space: normal; text-wrap: balance; }
-
-html[data-sep="stack"] .hero-dates br { display: none; }
-
-html:not([data-navtop="plain"]) .navband :focus-visible,
-html:not([data-navtop="plain"]) .skip-link:focus-visible { outline-color: var(--ink); }
-main:focus { outline: none; }
-
-@media (hover: none) {
-  .wordmark:hover .lid { transform: none; }
-  .wordmark:active .lid, .wordmark:focus-visible .lid { transform: translateY(-10px) rotate(-1.6deg); }
-}
-
-@media (forced-colors: active) {
-  html[data-sep="rule"] .sep::before, html[data-sep="round"] .sep::before { forced-color-adjust: none; background: CanvasText; }
-  .wordmark h1 { filter: none !important; }
-  
-  .wordmark .lid { position: relative; z-index: 1; height: 0; background: none; border-top: 4px solid; }
-}
-@media print {
-  .wordmark-window, .wordmark-firefox, .skip-link { display: none !important; }
-  .wordmark h1 {
-    opacity: 1 !important;
-    background: none !important;
-    filter: none !important;
-    -webkit-text-fill-color: currentColor;
-    color: var(--accent);
-  }
-  .wordmark .lid { height: 0; background: none; border-top: 4px solid var(--spark); }
-  .btn:not(.ghost) { background: none; color: var(--accent); }
-}
-</style>
-<style data-site="roster">
-.panel .roster { margin-top: 10px; }
-.roster summary {
-  width: fit-content;
-  color: var(--accent);
-  cursor: pointer;
-  font-family: Archivo, "Helvetica Neue", Arial, sans-serif;
-  font-size: .74rem;
-  font-weight: 650;
-  letter-spacing: .12em;
-  list-style: none;
-  text-transform: uppercase;
-}
-.roster summary::-webkit-details-marker { display: none; }
-.roster summary::after { content: "+"; display: inline-block; width: 1em; margin-left: .45em; text-align: center; }
-.roster[open] summary::after { content: "\2212"; }
-.roster summary:hover { color: var(--ink); }
-.roster-conductor { margin: 16px 0 0; }
-.roster-conductor span, .roster dt {
-  color: var(--season);
-  font-family: Archivo, "Helvetica Neue", Arial, sans-serif;
-  font-size: .7rem;
-  font-weight: 650;
-  letter-spacing: .12em;
-  text-transform: uppercase;
-}
-.roster-conductor span { margin-right: .6em; }
-.roster dl { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px clamp(16px, 2.4vw, 30px); margin: 16px 0 0; }
-.roster dt { margin-bottom: 8px; padding-bottom: 6px; border-bottom: 1px solid var(--hair); }
-.roster dd { margin: 0 0 9px; line-height: 1.3; }
-.roster-note { display: block; margin-top: 2px; color: var(--muted); font-size: .84em; }
-.roster-key { margin: 14px 0 0; color: var(--muted); font-size: .84em; }
-@media (max-width: 900px) { .roster dl { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 360px) { .roster dl { grid-template-columns: minmax(0, 1fr); } }
-@media print { .roster > :not(summary) { display: block; } }
-</style>
-<style data-site="tickets">
-.hero-dates .perf { display: block; }
-.panel .perfs { max-width: 62ch; margin: 14px 0 0; padding: 0; line-height: 1.45; list-style: none; }
-.perfs li + li { margin-top: 10px; }
-.perfs time { display: block; font-variant-numeric: tabular-nums; font-weight: 600; }
-.perf-venue { display: block; color: var(--muted); }
-.panel .ticket.buy { margin-top: 18px; }
-.panel .ticket.buy + .roster { margin-top: 16px; }
-@media (max-width: 520px) { .panel .ticket.buy .btn { display: flex; } }
-</style>
-<style data-site="load">
-.band.ridge, .band.humus, .support-art { background-color: var(--ground-2); background-image: none; }
-.band { overflow: hidden; }
-.band img, .support-art img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.band.ridge img { object-position: center 76%; }
-.band.humus img { object-position: center 42%; }
-.support-art img { position: absolute; inset: 0; object-position: 40% 18%; }
-@media (max-width: 820px) { .support-art img { object-position: 38% 30%; } }
-@media (max-width: 640px) and (max-resolution: 2dppx), (max-width: 430px) {
-  :root { --src-blooms: url("assets/derived/redon-nga-band-blooms-w1200.jpg"); }
-}
-@media (max-width: 425px) and (max-resolution: 2dppx) {
-  :root { --src-blooms: url("assets/derived/redon-nga-band-blooms-w800.jpg"); }
-}
-.signup-embed:not(.is-loaded) { min-height: 128px; }
-@media (max-width: 407px) { .signup-embed:not(.is-loaded) { min-height: 190px; } }
-@media (pointer: coarse) {
-  .brand-lockup { padding-block: 10px; margin-block: -10px; }
-  .roster summary { padding-block: .75em; }
-  .panel .ticket a:not(.btn), .join .fine a, footer .status a { display: inline-block; padding-block: .3em; }
-}
-@media print { .band img, .support-art img { display: none; } }
-</style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MusicGroup", "@id": "https://pandorasboxchoir.org/#choir", "name": "Pandora’s Box", "description": "A professional chamber choir performing in Washington, DC and Baltimore.", "url": "https://pandorasboxchoir.org/", "email": "hello@pandorasboxchoir.org", "genre": "Choral music", "areaServed": ["Washington, DC", "Baltimore, MD"]}, {"@type": "MusicEvent", "name": "Rose Ever Blooming", "description": "A Concert of Carols Through the Ages: Distler’s telling of the Christmas story, with music by Pérotin and Poston.", "startDate": "2026-12-12T19:00:00-05:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "Church of the Ascension and Saint Agnes", "address": {"@type": "PostalAddress", "streetAddress": "1215 Massachusetts Ave NW", "addressLocality": "Washington", "addressRegion": "DC", "addressCountry": "US"}}, "image": "https://pandorasboxchoir.org/assets/derived/share-card-rose-ever-blooming-1200x630.png", "performer": {"@id": "https://pandorasboxchoir.org/#choir"}, "organizer": {"@id": "https://pandorasboxchoir.org/#choir"}, "offers": {"@type": "Offer", "url": "https://pandorasboxchoir.org/tickets.html"}}, {"@type": "MusicEvent", "name": "Rose Ever Blooming", "description": "A Concert of Carols Through the Ages: Distler’s telling of the Christmas story, with music by Pérotin and Poston.", "startDate": "2026-12-13T15:00:00-05:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "Westmoreland Congregational United Church of Christ", "address": {"@type": "PostalAddress", "streetAddress": "1 Westmoreland Circle NW", "addressLocality": "Bethesda", "addressRegion": "MD", "addressCountry": "US", "postalCode": "20816"}}, "image": "https://pandorasboxchoir.org/assets/derived/share-card-rose-ever-blooming-1200x630.png", "performer": {"@id": "https://pandorasboxchoir.org/#choir"}, "organizer": {"@id": "https://pandorasboxchoir.org/#choir"}, "offers": {"@type": "Offer", "url": "https://pandorasboxchoir.org/tickets.html"}}]}</script>
-<style data-site="join">
-.hero-sentence { max-width: 20ch; font-size: clamp(1.6rem, 3.3vw, 2.5rem); line-height: 1.2; }
-.hero-dates { margin-top: 16px; }
-
-.join { border-top: 1px solid var(--hair); text-align: left; }
-.join-grid {
-  display: grid;
-  grid-template-columns: minmax(0, .92fr) minmax(300px, 1.08fr);
-  gap: clamp(34px, 7vw, 92px);
-  align-items: stretch;
-}
-.join-copy {
-  align-self: center;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 16px;
-  container-type: inline-size;
-}
-.join .pandora-mark { width: clamp(84px, 8vw, 104px); margin-bottom: 4px; }
-.join .display { margin: 0; font-size: min(clamp(2.3rem, 2.2rem + 2.06vw, 3.75rem), 14cqi); text-wrap: balance; }
-.join .copy { max-width: 52ch; }
-@media (min-width: 821px) { .join .support-art { min-height: 380px; } }
-
-.support-note {
-  display: grid;
-  grid-template-columns: minmax(150px, max(232px, 11rem)) minmax(0, 1fr);
-  column-gap: clamp(24px, 4.2vw, 54px);
-  row-gap: 8px;
-  margin-top: clamp(40px, 5.5vw, 68px);
-  padding-top: clamp(24px, 3.4vw, 36px);
-  border-top: 1px solid var(--hair);
-  scroll-margin-top: 24px;
-}
-.support-note .kicker { padding-top: .5em; }
-.support-note h3 {
-  margin: 0;
-  font-family: "ITC Korinna", Georgia, serif;
-  font-size: clamp(1.45rem, 2.5vw, 2rem);
-  font-weight: 700;
-  letter-spacing: .01em;
-  line-height: 1.06;
-  text-transform: uppercase;
-}
-.support-note p:not(.kicker) { max-width: 62ch; margin: 8px 0 0; color: var(--muted); }
-
-@media (max-width: 820px) { .join-grid { grid-template-columns: 1fr; } }
-@media (max-width: 700px) {
-  .support-note { display: block; }
-  .support-note .kicker { padding: 0 0 8px; }
-}
-</style>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/korinna/itc-korinna_bold.woff2" crossorigin>
+<link rel="stylesheet" href="site.css?v=7b750b3e38">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MusicGroup", "@id": "https://pandorasboxchoir.org/#choir", "name": "Pandora’s Box", "description": "A professional chamber choir performing in Washington, DC and Baltimore.", "url": "https://pandorasboxchoir.org/", "email": "hello@pandorasboxchoir.org", "genre": "Choral music", "areaServed": ["Washington, DC", "Baltimore, MD"]}, {"@type": "MusicEvent", "name": "Rose Ever Blooming", "description": "A Concert of Carols Through the Ages: Distler’s telling of the Christmas story, with music by Pérotin and Poston.", "startDate": "2026-12-12T19:00:00-05:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "Church of the Ascension and Saint Agnes", "address": {"@type": "PostalAddress", "streetAddress": "1215 Massachusetts Ave NW", "addressLocality": "Washington", "addressRegion": "DC", "addressCountry": "US"}}, "image": "https://pandorasboxchoir.org/assets/derived/share-card-rose-ever-blooming-1200x630.png", "performer": {"@id": "https://pandorasboxchoir.org/#choir"}, "organizer": {"@id": "https://pandorasboxchoir.org/#choir"}, "offers": {"@type": "Offer", "url": "https://pandorasboxchoir.org/tickets.html"}}, {"@type": "MusicEvent", "name": "Rose Ever Blooming", "description": "A Concert of Carols Through the Ages: Distler’s telling of the Christmas story, with music by Pérotin and Poston.", "startDate": "2026-12-13T15:00:00-05:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "Westmoreland Congregational United Church of Christ", "address": {"@type": "PostalAddress", "streetAddress": "1 Westmoreland Circle", "addressLocality": "Bethesda", "addressRegion": "MD", "addressCountry": "US", "postalCode": "20816"}}, "image": "https://pandorasboxchoir.org/assets/derived/share-card-rose-ever-blooming-1200x630.png", "performer": {"@id": "https://pandorasboxchoir.org/#choir"}, "organizer": {"@id": "https://pandorasboxchoir.org/#choir"}, "offers": {"@type": "Offer", "url": "https://pandorasboxchoir.org/tickets.html"}}]}</script>
 </head>
 <body>
 <a class="skip-link" href="#top">Skip to content</a>
 
-<div class="navband">
-  <div class="wrap">
-    <header class="site-header">
-      <a class="brand-lockup" href="#top" translate="no" aria-label="Pandora's Box, home">
-        <span class="brand-name">Pandora&rsquo;s Box</span>
+<header class="site-header on-hero" id="siteHeader">
+  <div class="wrap bar">
+    <div class="brandslot">
+      <a class="lockup" href="./" translate="no" aria-label="Pandora’s Box, home">
+        <span class="lid" aria-hidden="true"></span>
+        <span class="name">Pandora’s Box</span>
       </a>
-      <nav class="site-nav" aria-label="Primary navigation">
-        <a class="navlink" href="#season">Season One</a>
-        <a class="navlink" href="tickets.html">Tickets</a>
-        <a class="btn" href="#join">Join the list</a>
-      </nav>
-    </header>
+      <p class="kicker descriptor"><span>Chamber choir</span><span class="sep"> · </span><span>DC &amp; Baltimore</span></p>
+    </div>
+    <nav class="nav" aria-label="Primary">
+      <a href="#season">Season One</a>
+      <a href="#support">Support</a>
+      <a href="#join">Join the list</a>
+    </nav>
+    <a class="btn tix" href="tickets.html">Tickets</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
   </div>
-</div>
+  <nav class="menu" id="menu" aria-label="Menu" hidden>
+    <ul class="wrap">
+      <li><a href="#december">Rose Ever Blooming · Dec 12 &amp; 13</a></li>
+      <li><a href="#season">Season One</a></li>
+      <li><a href="#support">Support</a></li>
+      <li><a href="#join">Join the list</a></li>
+    </ul>
+  </nav>
+</header>
 
 <main id="top" tabindex="-1">
-  <section class="hero">
-    <div class="bgplate" role="img" aria-label="Flaxman's Pandora lifts the lid from the vessel as winged spirits stream out."></div>
-    <div class="fade" aria-hidden="true"></div>
-    <div class="wrap">
-      <div class="hero-copy">
-        <p class="kicker">Chamber&nbsp;choir&nbsp;&middot; DC&nbsp;&amp;&nbsp;Baltimore</p>
-        <a class="wordmark" href="#top" translate="no">
-          <span class="lid" aria-hidden="true"></span>
-          <span class="wordmark-stage">
-            <h1>Pandora&rsquo;s<br>Box</h1>
-            <span class="wordmark-window" aria-hidden="true"><span class="wordmark-paint"></span></span>
-            <canvas class="wordmark-firefox" aria-hidden="true"></canvas>
-          </span>
-        </a>
-        <p class="hero-sentence">Music with stakes.</p>
-        <p class="hero-dates"><strong>Next: <span class="work">Rose Ever Blooming</span></strong><span class="perf"><time class="nowrap" datetime="2026-12-12T19:00:00-05:00">Sat, Dec&nbsp;12, 7&nbsp;PM</time> &middot; <span class="nowrap">Washington,&nbsp;DC</span></span><span class="perf"><time class="nowrap" datetime="2026-12-13T15:00:00-05:00">Sun, Dec&nbsp;13, 3&nbsp;PM</time> &middot; <span class="nowrap">Bethesda,&nbsp;MD</span></span></p>
-        <div class="hero-actions">
-          <a class="btn" href="tickets.html#tickets-list">Buy tickets</a>
-          <a class="btn ghost" href="#season">Season One</a>
+
+  <section class="hero house" aria-labelledby="wordmark">
+    <div class="hero-mark">
+      <h1 class="wordmark" id="wordmark" translate="no">
+        <span class="lid" aria-hidden="true"></span>
+        <span class="display">Pandora’s<br> Box</span>
+      </h1>
+      <p class="tagline">Music with stakes.</p>
+    </div>
+
+    <div class="next">
+      <p class="next-line">
+        <span class="kicker">Next concert</span>
+        <a class="display next-title" href="#december">Rose Ever Blooming</a>
+        <span class="next-sub">A Concert of Carols Through the Ages</span>
+      </p>
+      <ul class="next-dates" aria-label="Performances">
+        <li><time datetime="2026-12-12T19:00:00-05:00">Sat, Dec 12, 7 PM</time> · Washington, DC</li>
+        <li><time datetime="2026-12-13T15:00:00-05:00">Sun, Dec 13, 3 PM</time> · Bethesda, MD</li>
+      </ul>
+      <a class="btn" href="tickets.html#tickets-list">Buy tickets</a>
+    </div>
+
+    <figure class="hero-art">
+      <picture>
+        <source media="(max-width: 759px)" width="1000" height="1000" sizes="100vw"
+                srcset="assets/redon-figure-square-640.jpg 640w, assets/redon-figure-square-1000.jpg 1000w">
+        <img src="assets/redon-figure-wide-1440.jpg"
+             srcset="assets/redon-figure-wide-1100.jpg 1100w, assets/redon-figure-wide-1440.jpg 1440w, assets/redon-figure-wide-1746.jpg 1746w"
+             sizes="100vw" width="1746" height="1360" fetchpriority="high" decoding="async"
+             alt="Odilon Redon’s painting Pandora: a figure in a blue robe, seen in profile, looks down at the closed box she holds in her hands.">
+      </picture>
+      <figcaption class="hero-credit">Odilon Redon, <i>Pandora</i> (detail), 1910/1912. National Gallery of Art, Washington.</figcaption>
+    </figure>
+  </section>
+
+  <section class="about house" aria-label="About the choir">
+    <div class="wrap about-grid">
+      <figure class="plate">
+        <picture>
+          <source media="(max-width: 759px)" srcset="assets/flaxman-plate7-tracing-phone.svg" width="2468" height="1192">
+          <img src="assets/flaxman-plate7-tracing.svg" width="2468" height="1192" loading="lazy" decoding="async"
+               alt="Pandora opening the vessel, traced after John Flaxman. She kneels at the right and lifts the lid. Small winged figures stream up and away. At the left Epimetheus recoils, one arm thrown over his head.">
+        </picture>
+        <figcaption>After John Flaxman, Pandora opening the vessel, from his illustrations to Hesiod.</figcaption>
+      </figure>
+      <p class="claim">Pandora’s Box brings together professional singers from the Washington and Baltimore area for music that asks something of us—as performers and listeners. We build our concerts around works we can’t leave alone, and invite you to hear what keeps us coming back.</p>
+    </div>
+  </section>
+
+  <section class="concert night" id="december" aria-labelledby="concert-title">
+    <div class="stage">
+      <figure class="stage-art">
+        <img src="assets/latour-newborn-2200.jpg"
+             srcset="assets/latour-newborn-1200.jpg 1200w, assets/latour-newborn-2200.jpg 2200w"
+             sizes="(min-width: 1000px) min(68vw, 122vh), 100vw" width="2200" height="1812" loading="lazy" decoding="async"
+             alt="Georges de La Tour’s painting The Newborn. By the light of a hidden candle, an older woman shields the flame with her raised hand while a young mother looks down at the swaddled child asleep in her arms.">
+      </figure>
+      <div class="wrap stage-inner">
+        <div class="stage-copy">
+          <p class="kicker">December 12 &amp; 13, 2026<span class="wide-only"> · Washington &amp; Bethesda</span></p>
+          <h2 class="display stage-title" id="concert-title">Rose Ever<br>Blooming</h2>
+          <p class="stage-sub">A Concert of Carols Through the Ages</p>
+          <ul class="perfs" aria-label="Performances">
+            <li class="perf">
+              <p class="kicker">Washington, DC</p>
+              <p class="display perf-when"><time datetime="2026-12-12T19:00:00-05:00">Sat Dec 12 · 7 pm</time></p>
+              <p class="perf-venue">Church of the Ascension and Saint Agnes</p>
+              <p class="perf-addr"><a href="https://www.google.com/maps/search/?api=1&amp;query=Church+of+the+Ascension+and+Saint+Agnes%2C+1215+Massachusetts+Ave+NW%2C+Washington%2C+DC" target="_blank" rel="noopener" aria-label="1215 Massachusetts Ave NW: open a map in a new tab">1215 Massachusetts Ave NW</a></p>
+            </li>
+            <li class="perf">
+              <p class="kicker">Bethesda, MD</p>
+              <p class="display perf-when"><time datetime="2026-12-13T15:00:00-05:00">Sun Dec 13 · 3 pm</time></p>
+              <p class="perf-venue">Westmoreland Congregational UCC</p>
+              <p class="perf-addr"><a href="https://www.google.com/maps/search/?api=1&amp;query=Westmoreland+Congregational+United+Church+of+Christ%2C+1+Westmoreland+Circle%2C+Bethesda%2C+MD" target="_blank" rel="noopener" aria-label="1 Westmoreland Circle: open a map in a new tab">1 Westmoreland Circle</a></p>
+            </li>
+          </ul>
+          <p class="stage-cta"><a class="btn" href="tickets.html#tickets-list">Buy tickets</a></p>
         </div>
       </div>
+      <p class="wrap stage-credit">Georges de La Tour, <i>The Newborn</i>, c.&nbsp;1645–48. Musée des Beaux-Arts, Rennes.</p>
     </div>
-  </section>
 
-  <section class="claim">
-    <div class="wrap">
-      <p>Pandora&rsquo;s Box brings together professional singers from the Washington and Baltimore area for music that asks something of us&mdash;as performers and listeners. We build our concerts around works we can&rsquo;t leave alone, and invite you to hear what keeps us coming back.</p>
+    <div class="program">
+      <div class="wrap program-grid">
+        <div>
+          <h3 class="kicker">The program</h3>
+          <p class="lede">Rose Ever Blooming takes its name from the old German carol at the heart of this program. “<span lang="de">Es ist ein Ros entsprungen</span>,” first printed in Cologne in 1599, sings of the shoot from the stem of Jesse foretold by Isaiah: a flower that opens in the cold of winter, in the middle of the night.</p>
+        </div>
+        <ol class="works">
+          <li>
+            <span class="kicker composer">Pérotin</span>
+            <span class="display work" lang="la">Viderunt omnes</span>
+          </li>
+          <li>
+            <span class="kicker composer">Elizabeth Poston</span>
+            <span class="display work">Three Christmas Motets</span>
+          </li>
+          <li>
+            <span class="kicker composer">Hugo Distler</span>
+            <span class="display work" lang="de">Die Weihnachts&shy;geschichte</span>
+          </li>
+        </ol>
+      </div>
     </div>
-  </section>
 
-  <div class="band blooms" aria-hidden="true"></div>
-
-  <section class="season" id="season">
-    <div class="wrap">
-      <header class="season-head">
-        <p class="kicker">Season One &middot; 2026&ndash;27</p>
-        <h2 class="display">Obsession</h2>
-        <p class="season-lede">Some ideas demand a lifetime&rsquo;s attention. Our first season explores devotion and the desire for freedom: the stories we return to, the convictions we hold, and the extraordinary music they inspire.</p>
-      </header>
-
-      <div class="panels">
-        <article class="panel has-art">
-          <figure class="panel-art">
-            <picture>
-              <source media="(max-width: 700px)" srcset="assets/derived/latour-newborn-detail-1000.jpg" width="1000" height="795">
-              <img src="assets/derived/latour-newborn-wide-2240.jpg" width="2240" height="1120" loading="lazy" alt="Georges de La Tour&rsquo;s painting The Newborn: in candlelight, a woman shields the flame with her raised hand while Mary looks down at the swaddled Child in her arms.">
-            </picture>
-            <figcaption>Georges de La Tour, <i>The Newborn</i>, c.&nbsp;1645&ndash;48. Mus&eacute;e des Beaux-Arts, Rennes.</figcaption>
-          </figure>
-          <p class="when"><span class="date">December 2026</span></p>
-          <h3><span class="work">Rose Ever Blooming</span></h3>
-          <p class="also">A Concert of Carols Through the Ages</p>
-          <p class="why">A familiar story, heard anew. Distler&rsquo;s telling of the Christmas story weaves solo voices and choir around the returning melody of &ldquo;Lo, How a Rose E&rsquo;er Blooming.&rdquo; Music by P&eacute;rotin and Poston completes a program of wonder, tenderness, and devotion.</p>
-          <ul class="perfs" aria-label="Performances"><li><time datetime="2026-12-12T19:00:00-05:00">Saturday, December&nbsp;12, 7&nbsp;PM</time><span class="perf-venue">Church of the Ascension and Saint Agnes, <span class="nowrap">Washington, DC</span></span></li><li><time datetime="2026-12-13T15:00:00-05:00">Sunday, December&nbsp;13, 3&nbsp;PM</time><span class="perf-venue">Westmoreland Congregational United Church of Christ, <span class="nowrap">Bethesda, MD</span></span></li></ul>
-          <p class="ticket buy"><a class="btn" href="tickets.html#tickets-list">Buy tickets</a></p>
-          <details class="roster"><summary>Who&rsquo;s singing</summary><p class="roster-conductor"><span>Conductor</span> Andrew Welch</p><dl><div><dt>Soprano</dt><dd>Amanda Densmoor<span class="roster-note" lang="de">Der Engel</span></dd><dd>Nicole Vernot-Jonas</dd><dd>Kerry Holahan<span class="roster-note" lang="de">Elisabeth</span></dd></div><div><dt>Alto</dt><dd>Matilda Smolij<span class="roster-note" lang="de">Maria</span></dd><dd>Charlotte Stewart</dd><dd>Grace &lsquo;Kai&rsquo; Kiver</dd></div><div><dt>Tenor</dt><dd>Patrick Kilbride</dd><dd>John Logan Wood</dd><dd>John Mullan<span class="roster-note" lang="de">Der Erz&auml;hler</span></dd></div><div><dt>Bass</dt><dd>Collin Power<span class="roster-note" lang="de">Simeon</span></dd><dd>Tommy Rust</dd><dd>Corbin Phillips<span class="roster-note" lang="de">Herodes</span></dd></div></dl><p class="roster-key">Solo roles in the Distler appear under each singer&rsquo;s name.</p></details>
-        </article>
-
-        <article class="panel">
-          <p class="when"><span class="date">May 2027</span></p>
-          <h3><span class="work" lang="fr" translate="no">Figure humaine</span></h3>
-          <p class="also">with Barnwell, Hogan, and Wolfe</p>
-          <p class="why">Poulenc&rsquo;s <em lang="fr" translate="no">Figure humaine</em> sets Paul &Eacute;luard&rsquo;s poetry in twelve unaccompanied vocal parts, culminating in a declaration of liberty. Alongside music by Barnwell, Hogan, and Wolfe, it anchors a program about the need to speak, the longing for freedom, and the strength we find in singing together.</p>
-          <p class="ticket"><a href="#join">Get ticket alerts &rarr;</a></p>
-        </article>
+    <div class="cast" id="singers">
+      <div class="wrap">
+        <div class="roster-head">
+          <h3 class="kicker">Who’s singing</h3>
+          <p class="who">Andrew Welch, <i>artistic director</i></p>
+        </div>
+        <dl class="voices">
+          <div><dt>Soprano</dt><dd>Amanda Densmoor</dd><dd>Nicole Vernot-Jonas</dd><dd>Kerry Holahan</dd></div>
+          <div><dt>Alto</dt><dd>Matilda Smolij</dd><dd>Charlotte Stewart</dd><dd>Grace ‘Kai’ Kiver</dd></div>
+          <div><dt>Tenor</dt><dd>Patrick Kilbride</dd><dd>John Logan Wood</dd><dd>John Mullan</dd></div>
+          <div><dt>Bass</dt><dd>Collin Power</dd><dd>Tommy Rust</dd><dd>Corbin Phillips</dd></div>
+        </dl>
       </div>
     </div>
   </section>
 
-  <section class="join" id="join">
+  <section class="season house white" id="season" aria-labelledby="season-h">
     <div class="wrap">
-      <div class="join-grid">
-        <div class="join-copy">
-          <div class="pandora-mark" role="img" aria-label="Pandora kneeling and lifting the lid from the vessel, the welded mark after Flaxman."></div>
-          <p class="kicker">Newsletter</p>
-          <h2 class="display">Join the mailing list</h2>
-          <p class="copy">Be part of our first season. Sign up for concert announcements, ticket releases, and occasional notes about the music we&rsquo;re preparing. We&rsquo;d love to see you at a performance.</p>
-          <div class="signup-embed" id="signupEmbed">
+      <header class="season-head">
+        <p class="kicker">Season One · 2026–27</p>
+        <h2 class="display" id="season-h">Obsession</h2>
+        <p class="lede">Some ideas demand a lifetime’s attention. Our first season explores devotion and the desire for freedom: the stories we return to, the convictions we hold, and the extraordinary music they inspire.</p>
+      </header>
+      <ol class="rows">
+        <li class="concert-row">
+          <p class="display concert-when">Dec 12 &amp; 13 <span class="kicker">2026 · On sale</span></p>
+          <div>
+            <h3 class="display"><a href="#december">Rose Ever Blooming</a></h3>
+            <p class="also">A Concert of Carols Through the Ages</p>
+            <p class="why">A familiar story, heard anew. Distler’s telling of the Christmas story weaves solo voices and choir around the returning melody of “Lo, How a Rose E’er Blooming.” Music by Pérotin and Poston completes a program of wonder, tenderness, and devotion.</p>
+          </div>
+          <p class="concert-cta"><a class="btn" href="tickets.html#tickets-list">Buy tickets</a></p>
+        </li>
+        <li class="concert-row">
+          <p class="display concert-when">May <span class="kicker">2027 · Announced</span></p>
+          <div>
+            <h3 class="display" lang="fr" translate="no">Figure humaine</h3>
+            <p class="also">with Barnwell, Hogan, and Wolfe</p>
+            <p class="why">Poulenc’s <em lang="fr" translate="no">Figure humaine</em> sets Paul Éluard’s poetry in twelve unaccompanied vocal parts, culminating in a declaration of liberty. Alongside music by Barnwell, Hogan, and Wolfe, it anchors a program about the need to speak, the longing for freedom, and the strength we find in singing together.</p>
+          </div>
+          <p class="concert-cta"><a class="btn ghost" href="#join">Get ticket alerts</a></p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="join house" id="join" aria-labelledby="join-h">
+    <div class="wrap join-grid">
+      <img class="mark" src="assets/pandora-mark.svg" width="1060" height="1049" loading="lazy" decoding="async" alt="Pandora kneeling and lifting the lid from the vessel: the choir’s mark, traced after Flaxman.">
+      <div class="join-main">
+        <p class="kicker">Newsletter</p>
+        <h2 class="section-title" id="join-h">Join the mailing list</h2>
+        <p>Be part of our first season. Sign up for concert announcements, ticket releases, and occasional notes about the music we’re preparing. We’d love to see you at a performance.</p>
+        <p id="support">Pandora’s Box is a new professional chamber choir. Join the mailing list to hear about ways to support the choir as our plans develop.</p>
+        <div class="signup-embed" id="signupEmbed">
           <p class="signup-load-status" id="signupLoadStatus" role="status" hidden></p>
           <script>
           (() => {
@@ -989,35 +307,33 @@ main:focus { outline: none; }
           </script>
           <noscript><p class="signup-load-status">Please enable JavaScript to use the mailing-list signup form.</p></noscript>
         </div>
-          <p class="fine">Concert announcements and choir news. Unsubscribe any time. <a href="privacy.html">Privacy</a>.</p>
-        </div>
-
-        <div class="support-art" role="img" aria-label="Detail from Redon's Pandora: Pandora in profile, holding the closed casket."><img src="assets/derived/redon-nga-hero-wide.jpg" srcset="assets/derived/redon-nga-hero-wide-w800.jpg 800w, assets/derived/redon-nga-hero-wide-w1400.jpg 1400w, assets/derived/redon-nga-hero-wide.jpg 1746w" sizes="(max-width: 820px) 100vw, 680px" width="1746" height="1180" alt="" loading="lazy" decoding="async"></div>
-      </div>
-
-      <div class="support-note" id="support">
-        <p class="kicker">Support</p>
-        <div>
-          <h3>Become a founding supporter</h3>
-          <p>Pandora&rsquo;s Box is a new professional chamber choir. Join the mailing list to hear about ways to support the choir as our plans develop.</p>
-        </div>
+        <p class="fine">Concert announcements and choir news. Unsubscribe any time. <a href="privacy.html">Privacy</a>.</p>
       </div>
     </div>
   </section>
-
-  <div class="band humus" aria-hidden="true"><img src="assets/derived/redon-nga-band-humus.jpg" srcset="assets/derived/redon-nga-band-humus-w800.jpg 800w, assets/derived/redon-nga-band-humus-w1200.jpg 1200w, assets/derived/redon-nga-band-humus.jpg 1600w" sizes="100vw" width="1600" height="495" alt="" loading="lazy" decoding="async"></div>
 </main>
 
-<footer>
+<footer class="site-footer">
   <div class="wrap">
-    <div class="cols">
-      <p class="fbrand"><strong translate="no">Pandora&rsquo;s Box</strong> &mdash; a new professional chamber choir performing in Washington, DC and Baltimore.</p>
-      <p class="status"><a href="mailto:hello@pandorasboxchoir.org">hello@pandorasboxchoir.org</a><br><a href="#support">Support</a> &middot; <a href="tickets.html">Tickets</a> &middot; <a href="privacy.html">Privacy</a></p>
+    <a class="foot-name" href="#top" translate="no" aria-label="Pandora’s Box, back to the top">
+      <span class="lid" aria-hidden="true"></span>
+      <span class="display">Pandora’s<br> Box</span>
+    </a>
+    <div class="foot-grid">
+      <div>
+        <p class="foot-contact"><a href="mailto:hello@pandorasboxchoir.org">hello@pandorasboxchoir.org</a></p>
+        <ul class="foot-links">
+          <li><a href="tickets.html">Tickets</a></li>
+          <li><a href="#season">Season One</a></li>
+          <li><a href="#support">Support</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+        </ul>
+      </div>
     </div>
-    <p class="credit">Line drawing: a single-pen tracing after John Flaxman, from <em lang="de">John Flaxman&rsquo;s Zeichnungen zu Sagen des klassischen Altertums</em> (Insel-Verlag, 1910), painted in the brand green. Public domain, via Wikimedia Commons. Painting details: Odilon Redon, <em>Pandora</em>, 1910/1912. National Gallery of Art, Washington, Chester Dale Collection (1963.10.56). NGA open access.</p>
+    <p class="credits">Odilon Redon, <i>Pandora</i>, 1910/1912. National Gallery of Art, Washington, Chester Dale Collection (1963.10.56). NGA open access. Line drawings traced after John Flaxman, from <i lang="de">John Flaxman’s Zeichnungen zu Sagen des klassischen Altertums</i> (Insel-Verlag, 1910). Public domain, via Wikimedia Commons. Georges de La Tour, <i>The Newborn</i>, c.&nbsp;1645–48. Musée des Beaux-Arts, Rennes. Public domain.</p>
   </div>
 </footer>
 
-<script src="assets/site.js" defer></script>
+<script src="site.js?v=62d9f8ef8a" defer onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>
