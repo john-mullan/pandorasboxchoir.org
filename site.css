@@ -644,20 +644,6 @@ figcaption { margin-top: 10px; color: var(--fg-mute); font-size: .84rem; line-he
   .foot-name .display { font-size: min(9.3vw, 9rem); background-image: url("assets/redon-name-fill-1940.jpg"); }
   .foot-name br { display: none; }
 }
-@keyframes paint-travel {
-  from { background-position: 50% 88%; }
-  to { background-position: 50% 30%; }
-}
-@supports (animation-timeline: view()) {
-  @media (prefers-reduced-motion: no-preference) {
-    .foot-name .display {
-      animation: paint-travel linear both;
-      animation-timeline: view();
-      animation-range: entry 0% cover 42%;
-    }
-  }
-}
-.site-footer.still .foot-name .display { animation: none; }
 @supports not ((background-clip: text) or (-webkit-background-clip: text)) {
   .foot-name .display { background: none; -webkit-text-fill-color: currentColor; color: var(--ground); }
 }
@@ -695,6 +681,7 @@ figcaption { margin-top: 10px; color: var(--fg-mute); font-size: .84rem; line-he
 .ticket-frame .wait .small { color: var(--fg-mute); font-size: .98rem; }
 #ludusWidget { position: relative; z-index: 1; display: block; width: 100%; border: 0; scroll-margin-top: 24px; transition: height .3s ease; }
 @media (max-width: 1279px) { .ticket-frame { margin-inline: calc(10px - var(--gutter)); } }
+@media (min-width: 740px) and (max-width: 999px) { .ticket-frame { margin-inline: calc((100% - 720px) / 2); } }
 .ticket-help { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; color: var(--fg-mute); font-size: 1rem; }
 .ticket-help p { margin: 0; }
 .mailing-note {
@@ -711,7 +698,7 @@ figcaption { margin-top: 10px; color: var(--fg-mute); font-size: .84rem; line-he
 .tix-plate { margin-top: clamp(48px, 7vw, 88px); }
 @media (min-width: 1280px) {
   .tix-grid {
-    grid-template-columns: minmax(0, 1fr) clamp(800px, 60%, 840px);
+    grid-template-columns: minmax(0, 1fr) 720px;
     grid-template-rows: auto 1fr;
     column-gap: clamp(36px, 4vw, 64px);
     row-gap: 0;
@@ -736,10 +723,10 @@ figcaption { margin-top: 10px; color: var(--fg-mute); font-size: .84rem; line-he
 }
 @media (forced-colors: active) {
   .lid { height: 0; border-top: 3px solid; background: none; }
-  .foot-name .display { animation: none; background: none; -webkit-text-fill-color: currentColor; color: CanvasText; }
+  .foot-name .display { background: none; -webkit-text-fill-color: currentColor; color: CanvasText; }
   .stage-art::after { display: none; }
 }
 @media print {
   .site-header, .skip-link, .stage-art::after { display: none !important; }
-  .foot-name .display { animation: none; background: none; -webkit-text-fill-color: currentColor; color: #F1E6D5; }
+  .foot-name .display { background: none; -webkit-text-fill-color: currentColor; color: #F1E6D5; }
 }
